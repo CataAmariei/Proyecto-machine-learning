@@ -1,0 +1,18 @@
+{
+    "winner_model_name": "Random_Forest",
+    "requires_scaling": false,
+    "features": [
+        "grid_limpio",
+        "round",
+        "edad_piloto",
+        "presupuesto_anual_M",
+        "media_puntos_piloto_5",
+        "media_puntos_equipo_5",
+        "fiabilidad_equipo_10",
+        "segmento_comercial"
+    ],
+    "val_f1": 0.783,
+    "test_f1": 0.8229,
+    "test_accuracy": 0.815,
+    "test_roc_auc": 0.8858
+}
